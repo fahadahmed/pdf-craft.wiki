@@ -1,6 +1,6 @@
-# PDF Editor Wiki
+# PDF Craft Wiki
 
-The PDF Editor (name TBA) is a web based application that allows users to perform various PDF related tasks like merging, splitting, compressing, signing and securing PDF documents. It also allows users to convert numerous file formats to PDF documents and vice versa. The aim of the application is to provide an easy and secure way to transform and manipulate PDF documents for various business uses.
+The PDF Craft is a web based application that allows users to perform various PDF related tasks like merging, splitting, compressing, signing and securing PDF documents. It also allows users to convert numerous file formats to PDF documents and vice versa. The aim of the application is to provide an easy and secure way to transform and manipulate PDF documents for various business uses.
 
 The distinguishing difference between this app and its competitors is the transparent pricing and also a valid single use charge for the app action. The application should cater to the needs of the customer by showing its pricing transparently and providing users to use the app for occassional use and not charging a large sum of money through monthly subscriptions. The subscription model should only cater for those users who need to use the app regularly.
 
